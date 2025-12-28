@@ -1,9 +1,3 @@
 {
-  "platforms": ["apple", "android", "web"],
-  "apple": {
-    "modules": ["ExpoPikaIdModule"]
-  },
-  "android": {
-    "modules": ["expo.modules.pikaid.ExpoPikaIdModule"]
-  }
+  "platforms": ["apple", "android", "web"]
 }
