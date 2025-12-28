@@ -1,7 +1,7 @@
 {
   "name": "expo-pika-id",
   "version": "0.1.0",
-  "description": "My new module",
+  "description": "Expo-compatible implementation of pika-id: type-prefixed, K-sortable unique IDs",
   "main": "build/index.js",
   "types": "build/index.d.ts",
   "scripts": {
@@ -18,25 +18,32 @@
   "keywords": [
     "react-native",
     "expo",
-    "expo-pika-id",
-    "ExpoPikaId"
+    "pika",
+    "snowflake",
+    "id",
+    "uuid",
+    "unique-id"
   ],
   "repository": "https://github.com/elliotekj/expo-pika-id",
   "bugs": {
     "url": "https://github.com/elliotekj/expo-pika-id/issues"
   },
   "author": "Elliot Jackson <elliot@elliotekj.com> (elliotekj)",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/elliotekj/expo-pika-id#readme",
   "dependencies": {},
   "devDependencies": {
     "@types/react": "~19.1.0",
     "expo-module-scripts": "^5.0.8",
     "expo": "^54.0.27",
+    "expo-crypto": "^15.0.0",
+    "expo-application": "^6.0.0",
     "react-native": "0.81.5"
   },
   "peerDependencies": {
     "expo": "*",
+    "expo-crypto": "*",
+    "expo-application": "*",
     "react": "*",
     "react-native": "*"
   }
